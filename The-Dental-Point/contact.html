@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#C9A227">
+<title>Contact & Book Appointment — The Dental Point | Dental Clinic New Delhi</title>
+<meta name="description" content="Book your dental appointment at The Dental Point, New Delhi. WhatsApp or call 8076690131. Open Monday to Sunday with same-day emergency slots.">
+<meta name="author" content="The Dental Point">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact & Book Appointment — The Dental Point | Dental Clinic New Delhi">
+<meta property="og:description" content="Book your dental appointment at The Dental Point, New Delhi. WhatsApp or call 8076690131. Open Monday to Sunday with same-day emergency slots.">
+<meta property="og:image" content="images/logo.png">
+<meta property="og:locale" content="en_IN">
+
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animation.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head><body class="page-inner">
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <span class="loader__glow"></span>
+    <span class="loader__ring"></span>
+    <span class="loader__ring loader__ring--2"></span>
+    <img src="images/logo.png" alt="The Dental Point" class="loader__logo">
+    <div class="loader__bar"><span></span></div>
+    <p class="loader__text">Premium Dental Care</p>
+  </div>
+</div>
+
+<!-- ============ PAGE TRANSITION CURTAIN ============ -->
+<div class="page-curtain" id="curtain" aria-hidden="true">
+  <span class="page-curtain__col"></span><span class="page-curtain__col"></span>
+  <span class="page-curtain__col"></span><span class="page-curtain__col"></span>
+  <span class="page-curtain__col"></span>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="The Dental Point — Home">
+      <img src="images/logo.png" alt="The Dental Point logo">
+    </a>
+
+    <nav class="nav__menu" aria-label="Primary">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="gallery.html" class="nav__link">Gallery</a>
+        <a href="faq.html" class="nav__link">FAQ</a>
+        <a href="contact.html" class="nav__link is-active">Contact</a>
+    </nav>
+
+    <div class="nav__cta">
+      <a href="tel:+918076690131" class="nav__phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>8076690131</span></a>
+      <a href="contact.html#book" class="btn btn--gold btn--sm">Book <span>Appointment</span></a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<div class="nav-drawer" id="drawer">
+    <a href="index.html" class="nav-drawer__link"><span>01</span>Home</a>
+    <a href="about.html" class="nav-drawer__link"><span>02</span>About</a>
+    <a href="services.html" class="nav-drawer__link"><span>03</span>Services</a>
+    <a href="gallery.html" class="nav-drawer__link"><span>04</span>Gallery</a>
+    <a href="faq.html" class="nav-drawer__link"><span>05</span>FAQ</a>
+    <a href="contact.html" class="nav-drawer__link"><span>06</span>Contact</a>
+  <div class="nav-drawer__foot">
+    <a href="contact.html#book" class="btn btn--gold">Book Appointment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="nav-drawer__meta">WhatsApp / Call &nbsp;<strong>8076690131</strong></p>
+    <p class="nav-drawer__meta">Open Monday – Sunday</p>
+  </div>
+</div>
+
+
+<main>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <img src="images/logo.png" alt="" class="page-hero__watermark" aria-hidden="true">
+  <div class="container">
+    <div class="page-hero__inner">
+      <p class="eyebrow eyebrow--center" data-aos="luxe-blur">The Dental Point</p>
+      <h1 data-split>Book Your<br>Appointment</h1>
+      <p data-aos="luxe-up" data-aos-delay="120">Call, WhatsApp or send the form below. We reply quickly, and emergency cases are always prioritised.</p>
+      <div class="crumbs" data-aos="fade-up" data-aos-delay="200"><a href="index.html">Home</a> <i>&mdash;</i> <span>Contact</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="book">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <p class="eyebrow" data-aos="luxe-blur">Get In Touch</p>
+        <h2 data-split>We are open<br>every single day</h2>
+        <div class="divider-gold"></div>
+        <p class="lead mb-3" data-aos="luxe-up">
+          The fastest way to reach us is WhatsApp &mdash; send your name and the problem, and we will suggest a slot.
+        </p>
+
+        <div class="info-stack">
+          <a class="info-card" href="https://wa.me/918076690131?text=Hello%20The%20Dental%20Point%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+            <span class="info-card__ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+            <div><h4>WhatsApp</h4><p>8076690131</p><small>Usually answered within the hour during clinic time.</small></div>
+          </a>
+
+          <a class="info-card" href="tel:+918076690131">
+            <span class="info-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18v-5a6 6 0 0 1 12 0v5"/><path d="M4 18h16v3H4zM12 3v2M4.5 6.5 6 8M19.5 6.5 18 8"/></svg></span>
+            <div><h4>Call in Case of Emergency</h4><p>8076690131</p><small>Severe pain, swelling or trauma &mdash; call, do not wait for a reply.</small></div>
+          </a>
+
+          <a class="info-card" href="tel:+919818077886">
+            <span class="info-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><h4>Clinic Reception</h4><p>9818077886</p><small>For appointments, reports and general queries.</small></div>
+          </a>
+
+          <a class="info-card" href="https://www.google.com/maps/place/the+dental+point/@28.535914,77.2263702,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce22883fcfa21:0x9736877fa19f0140!8m2!3d28.535914!4d77.2289451!16s%2Fg%2F11rq8yq_fp?entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+            <span class="info-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><h4>Clinic Address</h4><p>The Dental Point</p><small>Multispeciality Dental Clinic, New Delhi &mdash; 110017. Tap for directions.</small></div>
+          </a>
+
+          <div class="info-card">
+            <span class="info-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 1.9"/></svg></span>
+            <div style="width:100%">
+              <h4>Working Hours</h4>
+              <div class="hours-table">
+        <div class="hours-row" data-day="1"><b>Monday</b><span>10:00 AM – 8:00 PM</span></div>
+        <div class="hours-row" data-day="2"><b>Tuesday</b><span>10:00 AM – 8:00 PM</span></div>
+        <div class="hours-row" data-day="3"><b>Wednesday</b><span>10:00 AM – 8:00 PM</span></div>
+        <div class="hours-row" data-day="4"><b>Thursday</b><span>10:00 AM – 8:00 PM</span></div>
+        <div class="hours-row" data-day="5"><b>Friday</b><span>10:00 AM – 8:00 PM</span></div>
+        <div class="hours-row" data-day="6"><b>Saturday</b><span>10:00 AM – 8:00 PM</span></div>
+        <div class="hours-row" data-day="0"><b>Sunday</b><span>10:00 AM – 2:00 PM</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form" data-aos="luxe-scale">
+        <form class="form-card" data-tdp-form novalidate>
+          <h3>Request an Appointment</h3>
+          <p>Fill this in and we will confirm your slot on WhatsApp. Fields marked with a star are required.</p>
+
+          <div class="form-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="m8 12.4 2.6 2.6L16 9.6"/></svg>
+            <span><b>Thank you!</b> Your request has been prepared &mdash; confirm it in the WhatsApp window that just opened, or call us directly.</span>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="cf-name">Your Name *</label>
+              <input type="text" id="cf-name" name="name" placeholder="e.g. Ananya Sharma" autocomplete="name" required>
+              <span class="field__err">Please enter your full name.</span>
+            </div>
+            <div class="field">
+              <label for="cf-phone">Phone Number *</label>
+              <input type="tel" id="cf-phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" required>
+              <span class="field__err">Please enter a valid 10-digit mobile number.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cf-service">Treatment Needed</label>
+            <select id="cf-service" name="service">
+              <option value="">Not sure &mdash; please advise</option>
+            <option value="Dental Checkup">Dental Checkup</option>
+            <option value="Teeth Cleaning">Teeth Cleaning</option>
+            <option value="Root Canal">Root Canal</option>
+            <option value="Dental Implant">Dental Implant</option>
+            <option value="Smile Makeover">Smile Makeover</option>
+            <option value="Braces and Aligners">Braces &amp; Aligners</option>
+            <option value="Tooth Extraction">Tooth Extraction</option>
+            <option value="Crowns and Bridges">Crowns &amp; Bridges</option>
+            <option value="Dentures">Dentures</option>
+            <option value="Kids Dentistry">Kids Dentistry</option>
+            <option value="Teeth Whitening">Teeth Whitening</option>
+            <option value="Gum Treatment">Gum Treatment</option>
+              <option value="Emergency / Severe Pain">Emergency / Severe Pain</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cf-message">How Can We Help? *</label>
+            <textarea id="cf-message" name="message" placeholder="Tell us briefly what is troubling you, and a day or time that suits you." required></textarea>
+            <span class="field__err">Please tell us briefly how we can help.</span>
+          </div>
+
+          <button type="submit" class="btn btn--gold btn--wide">Book Appointment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="form-note">Your details are used only to contact you about this appointment.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section class="section section--cream section--tight">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--center">Find Us</p>
+      <h2 data-split>Easy to reach,<br>easy to park</h2>
+    </div>
+
+    <div class="map-wrap" data-aos="luxe-scale">
+      <iframe src="https://www.google.com/maps?q=the+dental+point,+28.535914,77.2263702&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="The Dental Point location on Google Maps" allowfullscreen></iframe>
+      <div class="map-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><b>The Dental Point</b><span>Multispeciality Dental Clinic, New Delhi</span></div>
+      </div>
+    </div>
+
+    <div class="text-center mt-3" data-aos="fade-up">
+      <a href="https://www.google.com/maps/place/the+dental+point/@28.535914,77.2263702,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce22883fcfa21:0x9736877fa19f0140!8m2!3d28.535914!4d77.2289451!16s%2Fg%2F11rq8yq_fp?entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="btn btn--outline">Open in Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+      <span class="marquee__item"><i></i>Painless Root Canals</span>
+      <span class="marquee__item"><i></i>Digital X-Ray</span>
+      <span class="marquee__item"><i></i>Zirconia Crowns</span>
+      <span class="marquee__item"><i></i>Implants</span>
+      <span class="marquee__item"><i></i>Smile Design</span>
+      <span class="marquee__item"><i></i>Kids Dentistry</span>
+      <span class="marquee__item"><i></i>Clear Aligners</span>
+      <span class="marquee__item"><i></i>Same-Day Emergency</span>
+      <span class="marquee__item"><i></i>Strict Sterilisation</span>
+  </div>
+</div>
+
+
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section section--dark" id="testimonials">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--center">Patient Stories</p>
+      <h2 data-split>Trusted by families<br>across South Delhi</h2>
+      <p>Real reviews from people who walked in nervous and walked out smiling.</p>
+    </div>
+
+    <div class="rating-strip" data-aos="luxe-scale">
+      <div class="rating-strip__b"><b>4.1&#9733;</b><span>Google Rating</span></div>
+      <span class="rating-strip__sep"></span>
+      <div class="rating-strip__b"><b>9,000+</b><span>Happy Patients</span></div>
+      <span class="rating-strip__sep"></span>
+      <div class="rating-strip__b"><b>15+</b><span>Years of Care</span></div>
+      <span class="rating-strip__sep"></span>
+      <div class="rating-strip__b"><b>2011</b><span>Serving Since</span></div>
+    </div>
+
+    <div class="swiper testi-swiper">
+      <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <div class="testi-card__top">
+                <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></div>
+                <span class="g-badge"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.9 11.9 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.6 14.7a7.1 7.1 0 0 1 0-4.6v-3H1.8a12 12 0 0 0 0 10.7z"/><path fill="#EA4335" d="M12 4.7c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.6 11.6 0 0 0 12 0 11.9 11.9 0 0 0 1.8 6.1l3.8 3a7.1 7.1 0 0 1 6.4-4.4z"/></svg> Google</span>
+              </div>
+              <p class="testi-card__txt">&ldquo;I had put off a root canal for two years out of pure fear. Dr. Pooja finished it in one sitting and I honestly felt nothing. The clinic is spotless and she explains every single step before doing it.&rdquo;</p>
+              <div class="testi-card__by">
+                <span class="avatar">G</span>
+                <div><b>Rohit Sharma</b><span>Saket, Delhi</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <div class="testi-card__top">
+                <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></div>
+                <span class="g-badge"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.9 11.9 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.6 14.7a7.1 7.1 0 0 1 0-4.6v-3H1.8a12 12 0 0 0 0 10.7z"/><path fill="#EA4335" d="M12 4.7c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.6 11.6 0 0 0 12 0 11.9 11.9 0 0 0 1.8 6.1l3.8 3a7.1 7.1 0 0 1 6.4-4.4z"/></svg> Google</span>
+              </div>
+              <p class="testi-card__txt">&ldquo;Took my 6-year-old here after a bad experience elsewhere. She was so patient with him — no forcing, no scolding. He now actually asks when we are going back to the tooth doctor.&rdquo;</p>
+              <div class="testi-card__by">
+                <span class="avatar">A</span>
+                <div><b>Anjali Verma</b><span>Malviya Nagar</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <div class="testi-card__top">
+                <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></div>
+                <span class="g-badge"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.9 11.9 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.6 14.7a7.1 7.1 0 0 1 0-4.6v-3H1.8a12 12 0 0 0 0 10.7z"/><path fill="#EA4335" d="M12 4.7c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.6 11.6 0 0 0 12 0 11.9 11.9 0 0 0 1.8 6.1l3.8 3a7.1 7.1 0 0 1 6.4-4.4z"/></svg> Google</span>
+              </div>
+              <p class="testi-card__txt">&ldquo;Got a zirconia crown done. The colour match is perfect, nobody can tell which tooth it is. Fair pricing too — she told me upfront what was needed and what could wait.&rdquo;</p>
+              <div class="testi-card__by">
+                <span class="avatar">M</span>
+                <div><b>Mohammed Faizan</b><span>Greater Kailash</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <div class="testi-card__top">
+                <div class="stars" aria-label="4 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".35"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></div>
+                <span class="g-badge"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.9 11.9 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.6 14.7a7.1 7.1 0 0 1 0-4.6v-3H1.8a12 12 0 0 0 0 10.7z"/><path fill="#EA4335" d="M12 4.7c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.6 11.6 0 0 0 12 0 11.9 11.9 0 0 0 1.8 6.1l3.8 3a7.1 7.1 0 0 1 6.4-4.4z"/></svg> Google</span>
+              </div>
+              <p class="testi-card__txt">&ldquo;Very clean set-up and genuinely honest advice. I was told by another clinic that I needed four fillings; here only one actually needed work. That honesty earned my whole family as patients.&rdquo;</p>
+              <div class="testi-card__by">
+                <span class="avatar">P</span>
+                <div><b>Priya Nair</b><span>Hauz Khas</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <div class="testi-card__top">
+                <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></div>
+                <span class="g-badge"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.9 11.9 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.6 14.7a7.1 7.1 0 0 1 0-4.6v-3H1.8a12 12 0 0 0 0 10.7z"/><path fill="#EA4335" d="M12 4.7c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.6 11.6 0 0 0 12 0 11.9 11.9 0 0 0 1.8 6.1l3.8 3a7.1 7.1 0 0 1 6.4-4.4z"/></svg> Google</span>
+              </div>
+              <p class="testi-card__txt">&ldquo;Complete dentures for my father at 74. Dr. Gaur took her time with the fitting and adjusted them twice at no extra cost. He is eating normally again after years.&rdquo;</p>
+              <div class="testi-card__by">
+                <span class="avatar">S</span>
+                <div><b>Suresh Gupta</b><span>Panchsheel Park</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <div class="testi-card__top">
+                <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></div>
+                <span class="g-badge"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.9 11.9 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.6 14.7a7.1 7.1 0 0 1 0-4.6v-3H1.8a12 12 0 0 0 0 10.7z"/><path fill="#EA4335" d="M12 4.7c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.6 11.6 0 0 0 12 0 11.9 11.9 0 0 0 1.8 6.1l3.8 3a7.1 7.1 0 0 1 6.4-4.4z"/></svg> Google</span>
+              </div>
+              <p class="testi-card__txt">&ldquo;Scaling and whitening before my wedding. The difference showed in every photograph. Warm staff, zero waiting time when you book a slot.&rdquo;</p>
+              <div class="testi-card__by">
+                <span class="avatar">N</span>
+                <div><b>Neha Kapoor</b><span>Sheikh Sarai</span></div>
+              </div>
+            </article>
+          </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="swiper-nav">
+      <button id="testiPrev" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+      <button id="testiNext" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <img src="images/logo.png" alt="" class="cta-band__deco" aria-hidden="true">
+  <div class="container">
+    <div class="cta-band__inner">
+      <div data-anim="fade-up">
+        <p class="eyebrow">Your Appointment</p>
+        <h2>Prefer to just talk to someone?</h2>
+        <p>Call the clinic and speak to us directly. We would rather answer your question honestly on the phone than have you worry about it all week.</p>
+      </div>
+      <div class="cta-band__actions" data-anim="fade-up" data-delay="0.12">
+        <a href="contact.html#book" class="btn btn--gold">Book Appointment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="https://wa.me/918076690131" target="_blank" rel="noopener" class="btn btn--ghost"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div class="footer__col footer__col--brand">
+        <img src="images/logo.png" alt="The Dental Point" class="footer__logo">
+        <p class="footer__about">
+          A multispeciality dental clinic in New Delhi led by Dr. Pooja Gaur, B.D.S. (Ex-Resident, DDUH).
+          Caring for over 9,000 smiles since 2011 with honest advice, modern equipment and uncompromising sterilisation.
+        </p>
+        <div class="footer__socials">
+          <a href="https://wa.me/918076690131" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+          <a href="https://www.google.com/maps/place/the+dental+point/@28.535914,77.2263702,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce22883fcfa21:0x9736877fa19f0140!8m2!3d28.535914!4d77.2289451!16s%2Fg%2F11rq8yq_fp?entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" aria-label="Find us on Google Maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+          <a href="tel:+918076690131" aria-label="Call us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h5>Quick Links</h5>
+        <nav class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer__col">
+        <h5>Services</h5>
+        <nav class="footer__links">
+        <a href="services.html#checkup">Dental Checkup</a>
+        <a href="services.html#cleaning">Teeth Cleaning</a>
+        <a href="services.html#root-canal">Root Canal</a>
+        <a href="services.html#implant">Dental Implant</a>
+        <a href="services.html#smile-makeover">Smile Makeover</a>
+        <a href="services.html#braces">Braces &amp; Aligners</a>
+        <a href="services.html">View All Services</a>
+        </nav>
+      </div>
+
+      <div class="footer__col footer__col--contact">
+        <h5>Get In Touch</h5>
+        <div class="footer__contact">
+          <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span><a href="https://wa.me/918076690131" target="_blank" rel="noopener">WhatsApp 8076690131</a></span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+918076690131">Emergency 8076690131</a><br><a href="tel:+919818077886">Clinic 9818077886</a></span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 1.9"/></svg><span>Monday &ndash; Sunday<br>10:00 AM &ndash; 8:00 PM</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><a href="https://www.google.com/maps/place/the+dental+point/@28.535914,77.2263702,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce22883fcfa21:0x9736877fa19f0140!8m2!3d28.535914!4d77.2289451!16s%2Fg%2F11rq8yq_fp?entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">The Dental Point, New Delhi &ndash; 110017</a></span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bar">
+      <p>&copy; <span data-year>2026</span> The Dental Point &middot; Multispeciality Dental Clinic. All rights reserved.</p>
+      <p>Dr. Pooja Gaur, B.D.S. (Ex-Resident, DDUH) &middot; Designed with care.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ============ FLOATING ACTIONS ============ -->
+<div class="floaty">
+  <a href="https://wa.me/918076690131?text=Hello%20The%20Dental%20Point%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="floaty__btn floaty__btn--wa" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span class="floaty__tip">WhatsApp Us</span>
+  </a>
+  <a href="tel:+918076690131" class="floaty__btn floaty__btn--call" aria-label="Call the clinic">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="floaty__tip">Emergency Call</span>
+  </a>
+</div>
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+
+<!-- ============ LIBRARIES (CDN) ============ -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- ============ SITE SCRIPTS ============ -->
+<script src="js/script.js"></script>
+<script src="js/gsap.js"></script>
+
+<script>
+  if (window.AOS) {
+    AOS.init({
+      duration: 900,
+      easing: 'ease-out-cubic',
+      once: true,
+      offset: 90,
+      disable: function () { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+    });
+    document.addEventListener('tdp:ready', function () { AOS.refreshHard(); });
+  }
+</script>
+</body>
+</html>
